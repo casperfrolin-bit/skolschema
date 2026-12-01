@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T13:20:01.783Z",
+  "updated": "2026-12-01T13:23:09.013Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14069,6 +14069,17 @@
       "end": "2026-12-02T11:20:00.000Z",
       "allDay": false,
       "calendarColor": "#FF7537"
+    },
+    {
+      "id": "c_643b49f25104dce0847168f2c8e0f601f84d8770dd7970c4cbf238f820e4b7e4@group.calendar.google.com::71s8iuelg5l39pn4e09gtesgls@google.com",
+      "calendar": "9A Svensgårdsskolan 26/27",
+      "calendarId": "c_643b49f25104dce0847168f2c8e0f601f84d8770dd7970c4cbf238f820e4b7e4@group.calendar.google.com",
+      "title": "Religionskunskap",
+      "description": "Läs och repetera s279-284 (fråga 1-5 ) s287-290 (fråga 1-6 + aktivitet 1)",
+      "start": "2026-12-02T13:15:00.000Z",
+      "end": "2026-12-02T14:30:00.000Z",
+      "allDay": false,
+      "calendarColor": "#9A9CFF"
     },
     {
       "id": "c_classroomffe6207a@group.calendar.google.com::cb6d1547541b3c382dba74201a99438d@google.com",
