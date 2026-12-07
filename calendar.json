@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:23:04.198Z",
+  "updated": "2026-12-07T11:28:03.592Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14188,6 +14188,17 @@
       "description": "Du presenterar delar av din roadtrip. Välj 1-2 bilder (dagar) som du presenterar muntligt i totalt 1-3 minuter. Din bild visas på Smartboarden och du berättar antingen helt fritt eller med hjälp av stödord.",
       "start": "2026-12-09T07:20:00.000Z",
       "end": "2026-12-09T08:40:00.000Z",
+      "allDay": false,
+      "calendarColor": "#FF7537"
+    },
+    {
+      "id": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com::19h6ed3fnm1es3k5cbbkf2sg10@google.com",
+      "calendar": "9B Svensgårdsskolan 26/27",
+      "calendarId": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com",
+      "title": "Religionskunskap",
+      "description": "Läs och repetera s303-306 + fr 1-4 s307 och aktivitet 2. Läs och repetera s309-312 + fr 1-5 s 313 och aktivitet 1. Gör gärna en av frågorna i classroom om Buddha.",
+      "start": "2026-12-09T10:10:00.000Z",
+      "end": "2026-12-09T11:20:00.000Z",
       "allDay": false,
       "calendarColor": "#FF7537"
     },
