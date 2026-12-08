@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:35:29.918Z",
+  "updated": "2026-12-08T12:38:13.846Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14201,6 +14201,17 @@
       "end": "2026-12-09T11:20:00.000Z",
       "allDay": false,
       "calendarColor": "#FF7537"
+    },
+    {
+      "id": "c_643b49f25104dce0847168f2c8e0f601f84d8770dd7970c4cbf238f820e4b7e4@group.calendar.google.com::5ibj1ev5cgiluhplo8boo3tpno@google.com",
+      "calendar": "9A Svensgårdsskolan 26/27",
+      "calendarId": "c_643b49f25104dce0847168f2c8e0f601f84d8770dd7970c4cbf238f820e4b7e4@group.calendar.google.com",
+      "title": "Religionskunskap",
+      "description": "Läs och repetera s303-306 + fr 1-4 s307 och aktivitet 2. Läs och repetera s309-312 + fr 1-5 s 313 och aktivitet 1. Gör gärna en av frågorna i classroom om Buddha.",
+      "start": "2026-12-09T13:15:00.000Z",
+      "end": "2026-12-09T14:30:00.000Z",
+      "allDay": false,
+      "calendarColor": "#9A9CFF"
     },
     {
       "id": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com::5aks9ef43j2lsj9f50m1stnpgn@google.com",
