@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:53:07.155Z",
+  "updated": "2026-12-09T11:58:04.669Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14253,7 +14253,7 @@
       "title": "Sv9b Muntlig presentation litterär epok",
       "description": "",
       "start": "2026-12-14T07:20:00.000Z",
-      "end": "2026-12-14T08:20:00.000Z",
+      "end": "2026-12-14T08:40:00.000Z",
       "allDay": false,
       "calendarColor": "#FF7537"
     },
@@ -14286,7 +14286,7 @@
       "title": "Sv9a Muntlig presentation litterär epok",
       "description": "",
       "start": "2026-12-15T07:20:00.000Z",
-      "end": "2026-12-15T08:20:00.000Z",
+      "end": "2026-12-15T08:40:00.000Z",
       "allDay": false,
       "calendarColor": "#9A9CFF"
     },
