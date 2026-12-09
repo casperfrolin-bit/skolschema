@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:08:09.049Z",
+  "updated": "2026-12-09T11:13:06.405Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14212,6 +14212,17 @@
       "end": "2026-12-09T14:30:00.000Z",
       "allDay": false,
       "calendarColor": "#9A9CFF"
+    },
+    {
+      "id": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com::74ili9oqtgi5tic7c9fa26r00i@google.com",
+      "calendar": "9B Svensgårdsskolan 26/27",
+      "calendarId": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com",
+      "title": "Religionskunskap",
+      "description": "Läs och repetera texten om centrala tankegångar inom buddhism s314-320 (titta också på anteckningar om återfödelse). Vi diskuterar dina svar på fr1-5 s321 och dina tankar kring svaren på aktivitet 2.",
+      "start": "2026-12-10T09:00:00.000Z",
+      "end": "2026-12-10T10:00:00.000Z",
+      "allDay": false,
+      "calendarColor": "#FF7537"
     },
     {
       "id": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com::5aks9ef43j2lsj9f50m1stnpgn@google.com",
