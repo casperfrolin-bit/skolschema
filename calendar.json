@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:18:30.311Z",
+  "updated": "2026-12-14T12:23:04.279Z",
   "events": [
     {
       "id": "c_classroom1584f80e@group.calendar.google.com::b09ad738b76439414a56f81668601ac5@google.com",
@@ -14342,6 +14342,17 @@
       "description": "Går att tidigarelägga till onsdag 16/12 på engelsklektionen om ni vill",
       "start": "2026-12-16T07:20:00.000Z",
       "end": "2026-12-16T08:40:00.000Z",
+      "allDay": false,
+      "calendarColor": "#FF7537"
+    },
+    {
+      "id": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com::36hho1bnaifuf5438mff7lalt7@google.com",
+      "calendar": "9B Svensgårdsskolan 26/27",
+      "calendarId": "c_a9a27892d52262149c5760e7152606510a94a5528fd8307437cc1a1b3791ab15@group.calendar.google.com",
+      "title": "Religionskunskap",
+      "description": "Läs och repetera s331-336 samt lös fr 1-10 s337. Vi ska även diskutera rutschemat över världsreligionerna",
+      "start": "2026-12-16T10:10:00.000Z",
+      "end": "2026-12-16T11:20:00.000Z",
       "allDay": false,
       "calendarColor": "#FF7537"
     },
